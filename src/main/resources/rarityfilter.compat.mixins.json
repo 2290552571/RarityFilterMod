@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.apothrarityfilter.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "rarityfilter.refmap.json",
+  "client": [
+    "UnifiedGridViewMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

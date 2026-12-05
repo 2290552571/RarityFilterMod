@@ -1,0 +1,22 @@
+# 编译产物与缓存
+build/
+.gradle/
+out/
+run/
+
+# 第三方前置模组 jar：仅用于本地编译，属于各模组作者的版权物，不得随源码分发
+libs/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# 系统文件
+Thumbs.db
+.DS_Store

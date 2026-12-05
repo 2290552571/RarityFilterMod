@@ -1,0 +1,5 @@
+{
+  "gui.apothrarityfilter.tooltip.filter": "Rarity: %s",
+  "gui.apothrarityfilter.tooltip.all": "All",
+  "gui.apothrarityfilter.tooltip.not_loaded": "Rarity: Apotheosis data not loaded"
+}

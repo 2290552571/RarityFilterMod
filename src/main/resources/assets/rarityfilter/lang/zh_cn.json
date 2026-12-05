@@ -1,0 +1,5 @@
+{
+  "gui.apothrarityfilter.tooltip.filter": "品质筛选：%s",
+  "gui.apothrarityfilter.tooltip.all": "全部",
+  "gui.apothrarityfilter.tooltip.not_loaded": "品质筛选：神化数据未加载"
+}
